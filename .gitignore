@@ -1,0 +1,11 @@
+*.clixml
+*.ova
+*.iso
+*.vmdk
+*.vmx
+.secrets/
+build/
+input/
+*.settings.json
+vyos-router.config.boot
+vyos-router.definition.json
